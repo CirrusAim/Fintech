@@ -28,10 +28,11 @@ A secure payment processing system built with .NET that implements industry-stan
 
 ## Configuration
 
-1. Update the `appsettings.json` file with your security settings:
+1. Copy `appsettings.example.json` to `appsettings.json` (root and `OnyxPaymentSystem/`) and fill in your security settings:
    - Generate a secure 32-byte encryption key
    - Generate a secure 16-byte initialization vector
    - Update merchant and terminal IDs
+   - Do not commit `appsettings.json`; only the example files belong in git
 
 2. In a production environment:
    - Store encryption keys in a Hardware Security Module (HSM)
